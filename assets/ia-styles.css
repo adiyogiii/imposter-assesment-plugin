@@ -1,0 +1,188 @@
+/* General Wrapper */
+.ia-wrapper {
+    font-family: Inter, system-ui, sans-serif;
+    max-width: 900px;
+    margin: 2rem auto;
+    padding: 1.5rem;
+    background: #ffffff;
+    border-radius: 0.75rem;
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.12);
+}
+
+/* Question Blocks */
+.ia-question {
+    margin-bottom: 1.25rem;
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+}
+
+.ia-question h4 {
+    margin: 0 0 0.5rem;
+    font-size: 1rem;
+    font-weight: 600;
+}
+.ia-subtitle {
+    color: #4b5563;
+    margin-bottom: 1.5rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+/* Info box */
+.ia-info-box {
+    background: #eff6ff;
+    border-left: 4px solid #2563eb;
+    padding: 0.75rem 1rem;
+    border-radius: 0.5rem;
+    font-size: 0.9rem;
+    color: #1f2933;
+    margin-bottom: 1.5rem;
+}
+
+/* Description */
+.ia-desc {
+    font-size: 0.9rem;
+    color: #4b5563;
+    margin-bottom: 0.25rem;
+}
+
+/* Radio options */
+.ia-options {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.ia-options label {
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    cursor: pointer;
+}
+
+.ia-options input {
+    margin-right: 0.25rem;
+}
+
+/* Buttons */
+.ia-btn {
+    background: linear-gradient(135deg, #2563eb, #4f46e5);
+    padding: 0.75rem 1.5rem;
+    border-radius: 999px;
+    color: #fff;
+    font-weight: 600;
+    font-size: 1rem;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.08s ease, box-shadow 0.08s ease, opacity 0.1s ease;
+    box-shadow: 0 10px 20px rgba(37, 99, 235, 0.35);
+}
+
+.ia-btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(37, 99, 235, 0.4);
+    opacity: 0.95;
+}
+
+/* PDF button - secondary style */
+#ia-pdf {
+    background: #f9fafb;
+    color: #374151; /* gray-700 */
+    border: 1px solid #e5e7eb;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+}
+
+#ia-pdf:hover {
+    background: #f3f4f6; /* gray-100 */
+}
+
+/* Results container */
+.ia-results {   
+    margin-top: 2rem;
+    padding: 1.5rem;
+    border-radius: 0.75rem;
+    background: #f9fafb;
+    border: 1px solid #e5e7eb;
+}
+
+/* Result headings */
+.ia-results h3 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.ia-results h4 {
+    font-size: 1rem;
+    font-weight: 700;
+}
+
+/* Score Range / Tags */
+.ia-badge {
+    display: inline-block;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: white;
+    margin-bottom: 0.5rem;
+}
+
+.ia-badge-low { background: #15803d; }         /* green */
+.ia-badge-moderate { background: #ea580c; }    /* orange */
+.ia-badge-high { background: #ef4444; }        /* red */
+.ia-badge-severe { background: #991b1b; }      /* dark red */
+
+/* Result score text */
+.ia-result-score {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+/* Dimension Cards */
+.ia-dim-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+.ia-dim-card {
+    padding: 0.9rem 1rem;
+    border-radius: 0.75rem;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    font-size: 0.9rem;
+    box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1), 0 2px 4px -1px rgba(0,0,0,0.06);
+}
+
+.ia-dim-card h3 {
+    margin: 0 0 0.25rem;
+    font-size: 0.95rem;
+    font-weight: 600;
+}
+
+.ia-dim-card .ia-result-score {
+    font-size: 0.85rem;
+    color: #6b7280;
+    margin-bottom: 0.25rem;
+}
+
+/* Footnote */
+.ia-footnote {
+    margin-top: 1rem;
+    font-size: 0.8rem;
+    color: #4b5563;
+}
+
+/* Results h2 styling */
+.ia-results h2 {
+    font-size: 1.2rem;
+    font-weight: 700;
+    margin-top: 0;
+    margin-bottom: 0.25rem;
+}
